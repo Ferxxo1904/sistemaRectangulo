@@ -1,0 +1,12 @@
+print("Corona Circular")
+print("█▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄█")
+print("█             FERCHO TEC              █")
+print("█▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀█")
+print("Sistema Rectangulo")
+base = float(input("Ingrese la base : "))
+altura = float(input("Ingrese la altura : "))
+area = (base * altura)/2
+peri = 2*(base + altura)
+print("Resultados")
+print("Area         : ", area.__round__(2))
+print("Perimetro    : ", peri.__round__(2))
